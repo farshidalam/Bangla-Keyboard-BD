@@ -1,0 +1,6 @@
+{
+  "name": "Lekhoni",
+  "description": "Bengali phonetic typing and English-to-Bengali writing studio for laptops with instant numbered suggestions, voice dictation, audio pronunciation, and local notes.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
